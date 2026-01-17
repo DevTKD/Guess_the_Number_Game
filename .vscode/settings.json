@@ -1,0 +1,30 @@
+{
+  "cSpell.words": [
+    "guessinggame"
+  ],
+  "editor.inlineSuggest.enabled": false,
+"editor.quickSuggestions": {
+  "other": false,
+  "comments": false,
+  "strings": false
+},
+  "editor.suggest.showMethods": false,
+  "editor.suggest.showFunctions": false,
+  "editor.suggest.showVariables": false,
+  "editor.suggest.showFields": false,
+  "editor.suggest.showClasses": false,
+  "editor.suggest.showKeywords": false,
+  "editor.suggest.showSnippets": false,
+  "editor.suggest.preview": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.tabCompletion": "off",
+  "editor.acceptSuggestionOnEnter": "off",
+  "java.completion.enabled": false,
+  "java.completion.matchCase": "off",
+  "java.completion.guessMethodArguments": "off",
+  "java.completion.postfix.enabled": false,
+  "java.completion.lazyResolveTextEdit.enabled": false,
+  "cursor.autocomplete.enabled": false,
+  "cursor.ai.inlineCompletions.enabled": false
+
+}
